@@ -1,0 +1,22 @@
+{
+  "name": "LUNCHBUDDY",
+  "symbol": "LB",
+  "description": "",
+  "image": "https://raw.githubusercontent.com/jangdaeyangbongmom-del/pump-metadata/main/token.jpg",
+  "external_url": "",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/jangdaeyangbongmom-del/pump-metadata/main/token.jpg",
+        "type": "image/jpeg"
+      }
+    ],
+    "category": "image"
+  },
+  "extensions": {
+    "website": "",
+    "twitter": "",
+    "telegram": ""
+  }
+}
